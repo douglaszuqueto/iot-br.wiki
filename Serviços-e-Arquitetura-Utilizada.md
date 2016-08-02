@@ -1,1 +1,1 @@
-# Serviços e Arquitetura Utilizada
+![ IoT Platform ](https://raw.githubusercontent.com/douglaszuqueto/tcc/master/wiki/images/IoT_Platform.png)
